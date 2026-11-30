@@ -1,6 +1,12 @@
 {
   "listings": [
     {
+      "company": "Mafatlal Industries Limited",
+      "date_of_listing": "2026-11-30",
+      "series": "EQ",
+      "symbol": "MAFATIND"
+    },
+    {
       "company": "Praxis Home Retail Limited-RE",
       "date_of_listing": "2026-11-27",
       "series": "BE",
@@ -485,24 +491,6 @@
       "date_of_listing": "2026-09-02",
       "series": "EQ",
       "symbol": "ANNU"
-    },
-    {
-      "company": "Symbiotec Pharmalab Limited",
-      "date_of_listing": "2026-09-01",
-      "series": "EQ",
-      "symbol": "SYMBIOTEC"
-    },
-    {
-      "company": "Skyways Air Services Limited",
-      "date_of_listing": "2026-09-01",
-      "series": "EQ",
-      "symbol": "SKYWAYS"
-    },
-    {
-      "company": "Hy-Tech Engineers Limited",
-      "date_of_listing": "2026-09-01",
-      "series": "EQ",
-      "symbol": "HTEL"
     }
   ]
 }
