@@ -1,16 +1,22 @@
 {
   "listings": [
     {
+      "company": "Spectrum Talent Management Limited",
+      "date_of_listing": "2026-12-01",
+      "series": "EQ",
+      "symbol": "SPECTSTM"
+    },
+    {
+      "company": "SML Mahindra Limited-RE",
+      "date_of_listing": "2026-12-01",
+      "series": "BE",
+      "symbol": "SMLMAH-RE"
+    },
+    {
       "company": "Mafatlal Industries Limited",
       "date_of_listing": "2026-11-30",
       "series": "EQ",
       "symbol": "MAFATIND"
-    },
-    {
-      "company": "Praxis Home Retail Limited-RE",
-      "date_of_listing": "2026-11-27",
-      "series": "BE",
-      "symbol": "PRAXIS-RE3"
     },
     {
       "company": "Mahanadi Coalfields Limited",
@@ -27,7 +33,7 @@
     {
       "company": "Oneclick Logistics India Limited",
       "date_of_listing": "2026-11-26",
-      "series": "EQ",
+      "series": "BE",
       "symbol": "OLIL"
     },
     {
@@ -485,12 +491,6 @@
       "date_of_listing": "2026-09-03",
       "series": "EQ",
       "symbol": "LUMINO"
-    },
-    {
-      "company": "Annu Projects Limited",
-      "date_of_listing": "2026-09-02",
-      "series": "EQ",
-      "symbol": "ANNU"
     }
   ]
 }
