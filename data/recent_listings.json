@@ -1,6 +1,18 @@
 {
   "listings": [
     {
+      "company": "Infinium Pharmachem Limited",
+      "date_of_listing": "2026-12-02",
+      "series": "BE",
+      "symbol": "INFINIUM"
+    },
+    {
+      "company": "Bonlon Industries Limited-RE",
+      "date_of_listing": "2026-12-02",
+      "series": "BE",
+      "symbol": "BONLON-RE"
+    },
+    {
       "company": "Spectrum Talent Management Limited",
       "date_of_listing": "2026-12-01",
       "series": "EQ",
@@ -485,12 +497,6 @@
       "date_of_listing": "2026-09-04",
       "series": "EQ",
       "symbol": "ESDS"
-    },
-    {
-      "company": "Lumino Industries Limited",
-      "date_of_listing": "2026-09-03",
-      "series": "EQ",
-      "symbol": "LUMINO"
     }
   ]
 }
