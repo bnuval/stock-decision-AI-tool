@@ -1,6 +1,12 @@
 {
   "listings": [
     {
+      "company": "Foodlink F&B Holdings (India) Limited",
+      "date_of_listing": "2026-12-03",
+      "series": "EQ",
+      "symbol": "FOODLINK"
+    },
+    {
       "company": "Infinium Pharmachem Limited",
       "date_of_listing": "2026-12-02",
       "series": "BE",
@@ -69,7 +75,7 @@
     {
       "company": "J.K.Shah Commerce Education Limited",
       "date_of_listing": "2026-11-18",
-      "series": "BE",
+      "series": "EQ",
       "symbol": "JKSHAH"
     },
     {
@@ -485,18 +491,6 @@
       "date_of_listing": "2026-09-07",
       "series": "EQ",
       "symbol": "PERNIASPOP"
-    },
-    {
-      "company": "Priority Jewels Limited",
-      "date_of_listing": "2026-09-04",
-      "series": "BE",
-      "symbol": "PRIORITY"
-    },
-    {
-      "company": "ESDS Software Solution Limited",
-      "date_of_listing": "2026-09-04",
-      "series": "EQ",
-      "symbol": "ESDS"
     }
   ]
 }
