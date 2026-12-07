@@ -25,12 +25,6 @@
       "symbol": "SPECTSTM"
     },
     {
-      "company": "SML Mahindra Limited-RE",
-      "date_of_listing": "2026-12-01",
-      "series": "BE",
-      "symbol": "SMLMAH-RE"
-    },
-    {
       "company": "Mafatlal Industries Limited",
       "date_of_listing": "2026-11-30",
       "series": "EQ",
@@ -473,18 +467,6 @@
       "date_of_listing": "2026-09-11",
       "series": "EQ",
       "symbol": "DOLLEX"
-    },
-    {
-      "company": "Rays of Belief Limited",
-      "date_of_listing": "2026-09-08",
-      "series": "EQ",
-      "symbol": "MOMSBELIEF"
-    },
-    {
-      "company": "Deepa Jewellers Limited",
-      "date_of_listing": "2026-09-08",
-      "series": "EQ",
-      "symbol": "DEEPA"
     }
   ]
 }
