@@ -1,6 +1,12 @@
 {
   "listings": [
     {
+      "company": "Matangi Rubber Limited",
+      "date_of_listing": "2026-12-08",
+      "series": "BE",
+      "symbol": "MATANGI"
+    },
+    {
       "company": "Foodlink F&B Holdings (India) Limited",
       "date_of_listing": "2026-12-03",
       "series": "EQ",
