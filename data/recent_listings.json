@@ -1,6 +1,18 @@
 {
   "listings": [
     {
+      "company": "Swara Baby Products Limited",
+      "date_of_listing": "2026-12-09",
+      "series": "EQ",
+      "symbol": "SWARA"
+    },
+    {
+      "company": "Monomark Engineering (India) Limited",
+      "date_of_listing": "2026-12-09",
+      "series": "BE",
+      "symbol": "MONOMARK"
+    },
+    {
       "company": "Matangi Rubber Limited",
       "date_of_listing": "2026-12-08",
       "series": "BE",
