@@ -1,6 +1,12 @@
 {
   "listings": [
     {
+      "company": "Encube Ethicals Limited",
+      "date_of_listing": "2026-12-10",
+      "series": "EQ",
+      "symbol": "ENCUBE"
+    },
+    {
       "company": "Swara Baby Products Limited",
       "date_of_listing": "2026-12-09",
       "series": "EQ",
@@ -479,12 +485,6 @@
       "date_of_listing": "2026-09-15",
       "series": "EQ",
       "symbol": "PRANAV"
-    },
-    {
-      "company": "Dollex Agrotech Limited",
-      "date_of_listing": "2026-09-11",
-      "series": "EQ",
-      "symbol": "DOLLEX"
     }
   ]
 }
