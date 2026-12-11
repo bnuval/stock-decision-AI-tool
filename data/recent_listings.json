@@ -1,6 +1,36 @@
 {
   "listings": [
     {
+      "company": "Travelstack Tech Limited",
+      "date_of_listing": "2026-12-11",
+      "series": "EQ",
+      "symbol": "TRAVELPLUS"
+    },
+    {
+      "company": "TMC Transformers (India) Limited",
+      "date_of_listing": "2026-12-11",
+      "series": "EQ",
+      "symbol": "TMCINDIA"
+    },
+    {
+      "company": "Tieramet Limited",
+      "date_of_listing": "2026-12-11",
+      "series": "BE",
+      "symbol": "TIERAMET"
+    },
+    {
+      "company": "Shri Keshav Cements and Infra Limited",
+      "date_of_listing": "2026-12-11",
+      "series": "EQ",
+      "symbol": "SKCIL"
+    },
+    {
+      "company": "Integris Medtech Limited",
+      "date_of_listing": "2026-12-11",
+      "series": "EQ",
+      "symbol": "INTEGRIS"
+    },
+    {
       "company": "Encube Ethicals Limited",
       "date_of_listing": "2026-12-10",
       "series": "EQ",
@@ -37,12 +67,6 @@
       "symbol": "INFINIUM"
     },
     {
-      "company": "Bonlon Industries Limited-RE",
-      "date_of_listing": "2026-12-02",
-      "series": "BE",
-      "symbol": "BONLON-RE"
-    },
-    {
       "company": "Spectrum Talent Management Limited",
       "date_of_listing": "2026-12-01",
       "series": "EQ",
@@ -63,7 +87,7 @@
     {
       "company": "HEG Limited",
       "date_of_listing": "2026-11-27",
-      "series": "BE",
+      "series": "EQ",
       "symbol": "HEGRAPHITE"
     },
     {
