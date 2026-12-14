@@ -1,6 +1,12 @@
 {
   "listings": [
     {
+      "company": "Gujarat Victory Forgings Limited",
+      "date_of_listing": "2026-12-14",
+      "series": "EQ",
+      "symbol": "GUJVICTORY"
+    },
+    {
       "company": "Travelstack Tech Limited",
       "date_of_listing": "2026-12-11",
       "series": "EQ",
@@ -165,7 +171,7 @@
     {
       "company": "Ennature Bio Pharma Limited",
       "date_of_listing": "2026-11-04",
-      "series": "EQ",
+      "series": "BE",
       "symbol": "ENNATURE"
     },
     {
@@ -503,12 +509,6 @@
       "date_of_listing": "2026-09-16",
       "series": "EQ",
       "symbol": "GLASSWALL"
-    },
-    {
-      "company": "Pranav Constructions Limited",
-      "date_of_listing": "2026-09-15",
-      "series": "EQ",
-      "symbol": "PRANAV"
     }
   ]
 }
