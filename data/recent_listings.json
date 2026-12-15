@@ -1,6 +1,24 @@
 {
   "listings": [
     {
+      "company": "Tanfac Industries Limited",
+      "date_of_listing": "2026-12-15",
+      "series": "EQ",
+      "symbol": "TANFACIND"
+    },
+    {
+      "company": "Milestone Gears Limited",
+      "date_of_listing": "2026-12-15",
+      "series": "EQ",
+      "symbol": "MILEGEARS"
+    },
+    {
+      "company": "Mehta Hitech Industries Limited",
+      "date_of_listing": "2026-12-15",
+      "series": "BE",
+      "symbol": "MEHTAHITEC"
+    },
+    {
       "company": "Gujarat Victory Forgings Limited",
       "date_of_listing": "2026-12-14",
       "series": "EQ",
@@ -417,7 +435,7 @@
     {
       "company": "Sonaselection India Limited",
       "date_of_listing": "2026-09-24",
-      "series": "EQ",
+      "series": "BE",
       "symbol": "SONA"
     },
     {
@@ -491,24 +509,6 @@
       "date_of_listing": "2026-09-17",
       "series": "EQ",
       "symbol": "ARCIL"
-    },
-    {
-      "company": "Prasol Chemicals Limited",
-      "date_of_listing": "2026-09-16",
-      "series": "EQ",
-      "symbol": "PRASOLCHEM"
-    },
-    {
-      "company": "Kanohar Electricals Limited",
-      "date_of_listing": "2026-09-16",
-      "series": "EQ",
-      "symbol": "KANOHAR"
-    },
-    {
-      "company": "Glass Wall Systems (India) Limited",
-      "date_of_listing": "2026-09-16",
-      "series": "EQ",
-      "symbol": "GLASSWALL"
     }
   ]
 }
