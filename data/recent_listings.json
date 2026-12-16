@@ -1,6 +1,18 @@
 {
   "listings": [
     {
+      "company": "Veritas Finance Limited",
+      "date_of_listing": "2026-12-16",
+      "series": "EQ",
+      "symbol": "VERITASFIN"
+    },
+    {
+      "company": "InCred Holdings Limited",
+      "date_of_listing": "2026-12-16",
+      "series": "EQ",
+      "symbol": "INCRDFIN"
+    },
+    {
       "company": "Tanfac Industries Limited",
       "date_of_listing": "2026-12-15",
       "series": "EQ",
@@ -473,42 +485,6 @@
       "date_of_listing": "2026-09-18",
       "series": "EQ",
       "symbol": "VEEGALAND"
-    },
-    {
-      "company": "Steamhouse India Limited",
-      "date_of_listing": "2026-09-17",
-      "series": "EQ",
-      "symbol": "STEAMHOUSE"
-    },
-    {
-      "company": "Rentomojo Limited",
-      "date_of_listing": "2026-09-17",
-      "series": "EQ",
-      "symbol": "RENTOMOJO"
-    },
-    {
-      "company": "Manipal Payment and Identity Solutions Limited",
-      "date_of_listing": "2026-09-17",
-      "series": "EQ",
-      "symbol": "MPIMANIPAL"
-    },
-    {
-      "company": "LCC Projects Limited",
-      "date_of_listing": "2026-09-17",
-      "series": "EQ",
-      "symbol": "LCCPROJECT"
-    },
-    {
-      "company": "Karamtara Engineering Limited",
-      "date_of_listing": "2026-09-17",
-      "series": "EQ",
-      "symbol": "KARAMTARA"
-    },
-    {
-      "company": "Asset Reconstruction Company (India) Limited",
-      "date_of_listing": "2026-09-17",
-      "series": "EQ",
-      "symbol": "ARCIL"
     }
   ]
 }
