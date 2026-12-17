@@ -1,6 +1,18 @@
 {
   "listings": [
     {
+      "company": "Lalbaba Engineering Limited",
+      "date_of_listing": "2026-12-17",
+      "series": "EQ",
+      "symbol": "LALBABA"
+    },
+    {
+      "company": "Social Worth Technologies Limited",
+      "date_of_listing": "2026-12-17",
+      "series": "EQ",
+      "symbol": "FIBE"
+    },
+    {
       "company": "Veritas Finance Limited",
       "date_of_listing": "2026-12-16",
       "series": "EQ",
@@ -479,12 +491,6 @@
       "date_of_listing": "2026-09-21",
       "series": "EQ",
       "symbol": "MANIKA"
-    },
-    {
-      "company": "Veegaland Developers Limited",
-      "date_of_listing": "2026-09-18",
-      "series": "EQ",
-      "symbol": "VEEGALAND"
     }
   ]
 }
