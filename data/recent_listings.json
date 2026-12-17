@@ -1,6 +1,18 @@
 {
   "listings": [
     {
+      "company": "Oravel Stays Limited",
+      "date_of_listing": "2026-12-18",
+      "series": "EQ",
+      "symbol": "PRISMOYO"
+    },
+    {
+      "company": "Atomberg Technologies Limited",
+      "date_of_listing": "2026-12-18",
+      "series": "EQ",
+      "symbol": "ATOMBERG"
+    },
+    {
       "company": "Lalbaba Engineering Limited",
       "date_of_listing": "2026-12-17",
       "series": "EQ",
