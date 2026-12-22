@@ -1,6 +1,18 @@
 {
   "listings": [
     {
+      "company": "Svatantra Microfin Limited",
+      "date_of_listing": "2026-12-23",
+      "series": "EQ",
+      "symbol": "SVATANTRA"
+    },
+    {
+      "company": "Sillverton Industries Limited",
+      "date_of_listing": "2026-12-23",
+      "series": "EQ",
+      "symbol": "SILLVERTON"
+    },
+    {
       "company": "Oravel Stays Limited",
       "date_of_listing": "2026-12-18",
       "series": "EQ",
@@ -105,7 +117,7 @@
     {
       "company": "Monomark Engineering (India) Limited",
       "date_of_listing": "2026-12-09",
-      "series": "BE",
+      "series": "EQ",
       "symbol": "MONOMARK"
     },
     {
@@ -467,12 +479,6 @@
       "date_of_listing": "2026-09-25",
       "series": "EQ",
       "symbol": "PARIN"
-    },
-    {
-      "company": "Sonaselection India Limited",
-      "date_of_listing": "2026-09-24",
-      "series": "BE",
-      "symbol": "SONA"
     }
   ]
 }
