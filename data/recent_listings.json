@@ -1,6 +1,30 @@
 {
   "listings": [
     {
+      "company": "Ujin Pharma Limited",
+      "date_of_listing": "2026-12-24",
+      "series": "EQ",
+      "symbol": "UJINPHARMA"
+    },
+    {
+      "company": "Hotel Polo Towers Limited",
+      "date_of_listing": "2026-12-24",
+      "series": "EQ",
+      "symbol": "HOTELPOLO"
+    },
+    {
+      "company": "Carlsberg India Limited",
+      "date_of_listing": "2026-12-24",
+      "series": "EQ",
+      "symbol": "CARLINDIA"
+    },
+    {
+      "company": "APPL Containers Limited",
+      "date_of_listing": "2026-12-24",
+      "series": "EQ",
+      "symbol": "APPLCONTNR"
+    },
+    {
       "company": "Svatantra Microfin Limited",
       "date_of_listing": "2026-12-23",
       "series": "EQ",
@@ -467,18 +491,6 @@
       "date_of_listing": "2026-09-29",
       "series": "EQ",
       "symbol": "VARMORA"
-    },
-    {
-      "company": "Uday Jewellery Industries Limited",
-      "date_of_listing": "2026-09-25",
-      "series": "BE",
-      "symbol": "UDAYJEW"
-    },
-    {
-      "company": "Parin Enterprises Limited",
-      "date_of_listing": "2026-09-25",
-      "series": "EQ",
-      "symbol": "PARIN"
     }
   ]
 }
