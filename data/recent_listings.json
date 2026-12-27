@@ -1,6 +1,18 @@
 {
   "listings": [
     {
+      "company": "Camlin Fine Sciences Limited-RE",
+      "date_of_listing": "2026-12-28",
+      "series": "BE",
+      "symbol": "CAMLIN-RE1"
+    },
+    {
+      "company": "Anjali LabTech Limited",
+      "date_of_listing": "2026-12-28",
+      "series": "EQ",
+      "symbol": "ANJALILAB"
+    },
+    {
       "company": "Ujin Pharma Limited",
       "date_of_listing": "2026-12-24",
       "series": "EQ",
@@ -111,7 +123,7 @@
     {
       "company": "Tieramet Limited",
       "date_of_listing": "2026-12-11",
-      "series": "BE",
+      "series": "EQ",
       "symbol": "TIERAMET"
     },
     {
@@ -485,12 +497,6 @@
       "date_of_listing": "2026-09-30",
       "series": "EQ",
       "symbol": "ADROITIND"
-    },
-    {
-      "company": "Varmora Granito Limited",
-      "date_of_listing": "2026-09-29",
-      "series": "EQ",
-      "symbol": "VARMORA"
     }
   ]
 }
