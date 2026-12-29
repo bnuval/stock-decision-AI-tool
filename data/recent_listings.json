@@ -467,36 +467,6 @@
       "date_of_listing": "2026-10-01",
       "series": "EQ",
       "symbol": "AONESTEELS"
-    },
-    {
-      "company": "Swastika Infra Limited",
-      "date_of_listing": "2026-09-30",
-      "series": "EQ",
-      "symbol": "SWASTIKAIN"
-    },
-    {
-      "company": "GSPL Transmission Limited",
-      "date_of_listing": "2026-09-30",
-      "series": "EQ",
-      "symbol": "GSPLTRANS"
-    },
-    {
-      "company": "Elevate Campuses Limited",
-      "date_of_listing": "2026-09-30",
-      "series": "EQ",
-      "symbol": "ELEVATE"
-    },
-    {
-      "company": "ArMee Infotech Limited",
-      "date_of_listing": "2026-09-30",
-      "series": "EQ",
-      "symbol": "ARMEE"
-    },
-    {
-      "company": "Adroit Industries (India) Limited",
-      "date_of_listing": "2026-09-30",
-      "series": "EQ",
-      "symbol": "ADROITIND"
     }
   ]
 }
