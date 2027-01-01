@@ -1,6 +1,12 @@
 {
   "listings": [
     {
+      "company": "Titan Securities Limited",
+      "date_of_listing": "2027-01-01",
+      "series": "EQ",
+      "symbol": "TITANSEC"
+    },
+    {
       "company": "Supreet Chemicals Limited",
       "date_of_listing": "2026-12-30",
       "series": "EQ",
@@ -17,12 +23,6 @@
       "date_of_listing": "2026-12-30",
       "series": "BE",
       "symbol": "KBUILD"
-    },
-    {
-      "company": "Camlin Fine Sciences Limited-RE",
-      "date_of_listing": "2026-12-28",
-      "series": "BE",
-      "symbol": "CAMLIN-RE1"
     },
     {
       "company": "Anjali LabTech Limited",
